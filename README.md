@@ -8,6 +8,7 @@ A simple python project that calculates student marks, average, grade, and pass/
  - Accepts marks for five subjects
  - Calculates total marks
  - Calculates Average marks
+ - Calculates CGP on a 10-point scale
  - Assigns a grade
  - Determine pass/fail status
  - Saves student results to a CVS file
